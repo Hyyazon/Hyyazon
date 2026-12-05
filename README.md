@@ -2,18 +2,19 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Hyyazon;Java+Backend+%7C+AI+Applications" alt="Typing SVG" />
 
-<p>
-  <strong>Software Engineering Student · Aspiring Java Backend Developer</strong>
-</p>
-
-<p>
-  Building backend projects, exploring AI applications, and learning how real-world systems work.
-</p>
-
+  <p>
+    <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28px" height="28px"/>
+    <strong>I'm currently focused on Agent.</strong>
+  </p>
+  <p>
+    <code>🐼 Born 2005.09</code>
+    <code>📍 Now Base in XiaMen.</code>
+  </p>
+  
 <p>
   <a href="https://github.com/Hyyazon/EMVideo-AI"><img src="https://img.shields.io/badge/Featured_Project-EMVideo--AI-2F80ED?style=flat-square&logo=github&logoColor=white" alt="Featured Project" /></a>
   <img src="https://img.shields.io/badge/Focus-Java_Backend-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java Backend" />
-  <img src="https://img.shields.io/badge/Exploring-AI_Applications-7B61FF?style=flat-square" alt="AI Applications" />
+  <img src="https://img.shields.io/badge/Exploring-AI_Applications-7B61FF?style=flat-square" alt="Agent" />
 </p>
 
 </div>
@@ -65,29 +66,30 @@ A personal project for video upload, speech transcription, and AI-powered conten
 
 ### 🧰 Technologies
 
-<p>
-  <img src="https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-3.5-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-Learning-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-Used-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain4j-1.16.3-333333?style=flat-square" />
-  <img src="https://img.shields.io/badge/Git-Used-F05032?style=flat-square&logo=git&logoColor=white" />
-</p>
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)](https://spring.io/projects/spring-boot)
+[![LangChain](https://img.shields.io/badge/LangChain4j-1C3C3C?style=flat-square&logo=langchain&logoColor=white)](https://docs.langchain4j.dev/)
 
-### 📊 GitHub Overview
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)](https://redis.io/)
+[![RocketMQ](https://img.shields.io/badge/RocketMQ-C12229?style=flat-square&logo=apache%20rocketmq&logoColor=white)](https://rocketmq.apache.org/)
+[![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)](https://min.io/)
+[![Nacos](https://img.shields.io/badge/Nacos-1C8EED?style=flat-square&logo=alibaba-cloud&logoColor=white)](https://nacos.io/)
 
-<div align="center">
+[![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white)](https://maven.apache.org/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
+[![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)](https://www.jetbrains.com/idea/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.linux.org/)
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hyyazon&theme=tokyonight" alt="GitHub stats" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hyyazon&theme=tokyonight" alt="Top languages" />
-
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hyyazon&theme=tokyonight" alt="Contribution overview" />
-
-</div>
-
----
-
-<div align="center">
-  <sub>Learning by building. Improving through debugging. Growing through open source.</sub>
-</div>
+<!-- 外层 div：控制整体的上下间距 -->
+<div style="margin: 10px 0">   
+  <!-- 第一个链接：力扣跳转 -->
+  <a href="https://leetcode.cn/u/hyyazon/">  
+    <!-- 链接里的图片：力扣徽章 -->
+    <img 
+      src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetCode&logoColor=white" 
+      alt="LeetCode"
+    >  
+  </a>  
+</
